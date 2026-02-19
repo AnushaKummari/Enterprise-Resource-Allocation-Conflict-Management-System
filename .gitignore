@@ -1,0 +1,11 @@
+# Frontend / React
+Frontend/rms-frontend/node_modules/
+Frontend/rms-frontend/build/
+Frontend/rms-frontend/.idea/
+Frontend/rms-frontend/*.log
+
+# Backend / Spring Boot
+Backend/resource-management-system/target/
+Backend/resource-management-system/.idea/
+Backend/resource-management-system/*.iml
+Backend/resource-management-system/*.log
