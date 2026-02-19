@@ -9,3 +9,11 @@ Backend/resource-management-system/target/
 Backend/resource-management-system/.idea/
 Backend/resource-management-system/*.iml
 Backend/resource-management-system/*.log
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Env
+.env
